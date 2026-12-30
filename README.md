@@ -1,34 +1,34 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# DevBench Pro — Developer, API & SEO Utility Workbench
 
-## Getting Started
+A fast, daylight-themed developer & technical SEO toolkit built with **Next.js (App Router, Static Export)**, **TypeScript**, native **Web Crypto API**, and handcrafted **Vanilla CSS**, architected for high-CPC **Google AdSense monetization**.
 
-First, run the development server:
+## Why This Product Makes Money
+- **Top-Tier Global AdSense CPCs:** Web development, B2B SaaS, API infrastructure, cloud hosting, and SEO software advertisers bid heavily on developer/marketer utility audiences.
+- **Repeat Daily Bookmarks:** Engineers and technical SEOs return daily to format JSON, inspect JWTs, test regexes, preview Google SERPs, and verify WCAG contrast.
+- **Zero Backend Cost:** Configured with `output: 'export'` for pure static HTML/CSS/JS deployment on any global CDN.
 
+## Included Tools (8 Browser-Native Utilities)
+1. **JSON Formatter, Validator & TS/CSV Converter** (`/tools/json-formatter`)
+2. **JWT Decoder & Security Inspector** (`/tools/jwt-decoder`)
+3. **Regex Tester & Match Highlighter** (`/tools/regex-tester`) — includes Email, India GSTIN, India PAN, IPv4, ISO Date presets!
+4. **SEO Meta Tag, SERP & JSON-LD Schema Generator** (`/tools/seo-meta-preview`)
+5. **Cron Expression Parser & Schedule Simulator** (`/tools/cron-parser`)
+6. **Base64, URL & SHA Hash Generator** (`/tools/encoding-hash`) — real SHA-1/256/384/512 via Web Crypto API
+7. **WCAG Color Contrast & Accessibility Checker** (`/tools/color-contrast`)
+8. **Text Diff & Word Density Analyzer** (`/tools/text-diff`)
+
+## Quick Start
 ```bash
+npm install
+cp .env.example .env.local
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+```
+Production static export (`out/`):
+```bash
+npm run build
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Documentation
+- [Setup & Deployment Guide](docs/SETUP_AND_DEPLOY.md)
+- [Google AdSense Monetization Guide](docs/ADSENSE_MONETIZATION_GUIDE.md)
+- [Architecture & Adding Tools](docs/ARCHITECTURE.md)
